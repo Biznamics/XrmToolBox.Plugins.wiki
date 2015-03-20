@@ -2,7 +2,7 @@ Welcome to the **Cinteros BlackBelt** plugins set for outstanding [XrmToolBox](h
 
 This set includes following tools (in alphabetical order):
 
-* DataUpdateTool
+* [[DataUpdateTool|DataUpdateTool]]
 * StepsManipulationTool
 * VersionVerificationTool
 * XamlMigrationTool
