@@ -4,7 +4,7 @@ This set includes following tools (in alphabetical order):
 
 * [[DataUpdateTool|DataUpdateTool]]
 * StepsManipulationTool
-* VersionVerificationTool
+* [[VersionVerificationTool|VersionVerificationTool]]
 * XamlMigrationTool
 
 
